@@ -130,7 +130,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           description:
             "Webdesign, web development, webshops, branding, logo ontwerp, SEO en AI search optimalisatie voor ondernemers in Twente en Overijssel.",
           email: "info@webagencytwente.nl",
-          telephone: "+31623816297",
           areaServed: [
             { "@type": "City", name: "Enschede" },
             { "@type": "City", name: "Hengelo" },

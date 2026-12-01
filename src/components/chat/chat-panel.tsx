@@ -87,9 +87,9 @@ export function ChatPanel({
     } catch {
       add(
         "assistant",
-        "Er is technisch iets misgegaan. Je kunt ons bereiken via info@webagencytwente.nl of 06 23 81 62 97.",
+        "Er is technisch iets misgegaan. Je kunt ons bereiken via info@webagencytwente.nl.",
         [],
-        ["Stuur een e-mail", "Bel ons"],
+        ["Stuur een e-mail"],
       );
     } finally {
       setTyping(false);
@@ -119,9 +119,6 @@ export function ChatPanel({
     },
     "Stuur een e-mail": () => {
       window.location.href = "mailto:info@webagencytwente.nl";
-    },
-    "Bel ons": () => {
-      window.location.href = "tel:+31623816297";
     },
     "Terug naar het begin": () => {
       setForm(false);

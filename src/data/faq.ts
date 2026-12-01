@@ -126,10 +126,10 @@ export const faqs: Faq[] = [
     category: "Algemeen",
     question: "Hoe neem ik contact op?",
     answer:
-      "Je kunt hier je gegevens achterlaten, mailen naar info@webagencytwente.nl of bellen naar 06 23 81 62 97. We denken graag mee.",
-    keywords: ["contact", "mailen", "bellen", "bereiken", "iemand spreken"],
+      "Je kunt hier je gegevens achterlaten of mailen naar info@webagencytwente.nl. We denken graag mee.",
+    keywords: ["contact", "mailen", "bereiken", "iemand spreken"],
     follow: ["Hoe werkt samenwerken?", "Welke diensten bieden jullie?"],
-    actions: ["Laat mijn gegevens achter", "Stuur een e-mail", "Bel ons"],
+    actions: ["Laat mijn gegevens achter", "Stuur een e-mail"],
   },
   {
     id: "process",

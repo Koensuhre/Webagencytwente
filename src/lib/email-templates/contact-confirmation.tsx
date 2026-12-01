@@ -68,7 +68,7 @@ const ContactConfirmation = ({ name, fields = [], message = '' }: Props) => (
           ) : null}
         </Section>
         <Text style={muted}>
-          Klopt er iets niet? Beantwoord deze mail of bel ons op +31 6 23 81 62 97.
+          Klopt er iets niet? Beantwoord dan deze mail.
         </Text>
       </Container>
     </Body>

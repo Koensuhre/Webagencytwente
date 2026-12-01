@@ -62,10 +62,6 @@ function ContactPage() {
                 Liever direct contact?{" "}
                 <a href="mailto:info@webagencytwente.nl" className="font-semibold hover:text-primary">
                   info@webagencytwente.nl
-                </a>{" "}
-                ·{" "}
-                <a href="tel:+31623816297" className="font-semibold hover:text-primary">
-                  +31 6 23 81 62 97
                 </a>
               </p>
             </motion.div>

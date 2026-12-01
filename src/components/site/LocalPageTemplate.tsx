@@ -34,7 +34,6 @@ export function localPageHead(page: LocalPage) {
               name: "Web Agency Twente",
               url: BASE_URL,
               email: "info@webagencytwente.nl",
-              telephone: "+31623816297",
               image: `${BASE_URL}/favicon.png`,
               priceRange: "€€",
               address: {

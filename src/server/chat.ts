@@ -35,7 +35,7 @@ export function handleChatMessage(message: string): ChatReply | { error: string 
     answer:
       "Die vraag begrijp ik niet helemaal. Kies hieronder een onderwerp, of laat je gegevens achter — dan reageert een collega persoonlijk.",
     choices: fallbackTopics,
-    actions: ["Laat mijn gegevens achter", "Stuur een e-mail", "Bel ons"],
+    actions: ["Laat mijn gegevens achter", "Stuur een e-mail"],
     qualify: false,
   };
 }
