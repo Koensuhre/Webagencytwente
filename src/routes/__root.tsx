@@ -10,6 +10,7 @@ import {
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -91,12 +92,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: "Web Agency Twente" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:title", content: "Webdesign Twente | Website laten maken — Web Agency Twente" },
-      { property: "og:description", content: "Website laten maken in Twente? Web Agency Twente ontwerpt en bouwt websites, webshops en SEO voor ondernemers in Enschede, Hengelo en Almelo. Vraag een gratis website scan aan." },
+      {
+        property: "og:title",
+        content: "Webdesign Twente | Website laten maken — Web Agency Twente",
+      },
+      {
+        property: "og:description",
+        content:
+          "Website laten maken in Twente? Web Agency Twente ontwerpt en bouwt websites, webshops en SEO voor ondernemers in Enschede, Hengelo en Almelo. Vraag een gratis website scan aan.",
+      },
       { property: "og:image", content: "https://webagencytwente.nl/og-image.png" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
-      { property: "og:image:alt", content: "Webdesign Twente | Website laten maken — Web Agency Twente" },
+      {
+        property: "og:image:alt",
+        content: "Webdesign Twente | Website laten maken — Web Agency Twente",
+      },
       { name: "twitter:image", content: "https://webagencytwente.nl/og-image.png" },
     ],
     links: [
@@ -215,6 +226,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <Outlet />
       <ChatWidget />
+      <Analytics />
     </QueryClientProvider>
   );
 }
