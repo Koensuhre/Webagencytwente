@@ -3,7 +3,6 @@ import { z } from "zod";
 export const leadSchema = z.object({
   name: z.string().trim().min(2, "Vul je naam in.").max(100),
   email: z.string().trim().email("Vul een geldig e-mailadres in.").max(160),
-  phone: z.string().trim().max(40).optional().or(z.literal("")),
   company: z.string().trim().max(120).optional().or(z.literal("")),
   service: z.string().min(1),
   goal: z.string().min(1),

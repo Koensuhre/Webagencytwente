@@ -17,7 +17,6 @@ export type Lead = {
   createdAt: string;
   name: string;
   email: string;
-  phone?: string | undefined;
   company?: string | undefined;
   service: string;
   goal: string;

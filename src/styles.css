@@ -271,7 +271,7 @@
   }
 }
 
-/* Fluid display sizes: scale smoothly from small phones to large desktops. */
+/* Fluid display sizes: scale smoothly from small screens to large desktops. */
 @utility display-hero {
   font-size: clamp(3rem, 13vw, 9.5rem);
   line-height: 0.95;
@@ -312,7 +312,7 @@
   will-change: transform;
 }
 
-/* Heavy blur is expensive on phones — soften it and drop the idle animation. */
+/* Heavy blur is expensive on mobile devices — soften it and drop the idle animation. */
 @media (max-width: 640px) {
   .grain-blob {
     filter: blur(38px);

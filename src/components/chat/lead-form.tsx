@@ -36,7 +36,6 @@ const steps: [keyof LeadInput, string, string[]][] = [
 const empty: LeadInput = {
   name: "",
   email: "",
-  phone: "",
   company: "",
   service: "",
   goal: "",
@@ -171,7 +170,6 @@ export function LeadForm({
         [
           ["name", "Naam *"],
           ["email", "E-mail *"],
-          ["phone", "Telefoonnummer (optioneel)"],
           ["company", "Bedrijfsnaam (optioneel)"],
           ["notes", "Extra toelichting (optioneel)"],
         ] as const

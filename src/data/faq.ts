@@ -157,7 +157,7 @@ export const faqs: Faq[] = [
     question: "Zijn websites mobielvriendelijk?",
     answer:
       "Altijd. We ontwerpen en testen vanaf het begin voor mobiel, tablet en desktop, met aandacht voor snelheid en toegankelijkheid.",
-    keywords: ["mobiel", "responsive", "telefoon", "tablet"],
+    keywords: ["mobiel", "responsive", "tablet"],
     follow: ["Kunnen jullie een bestaande website verbeteren?", "Helpen jullie met SEO?"],
     actions: ["Gratis website scan"],
   },

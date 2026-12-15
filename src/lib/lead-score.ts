@@ -6,7 +6,6 @@ type ScoreInput = {
   service: string;
   goal: string;
   websiteUrl?: string | undefined;
-  phone?: string | undefined;
   notes?: string | undefined;
 };
 
@@ -17,7 +16,6 @@ export function scoreLead(lead: ScoreInput): { score: number; label: LeadLabel }
   if (lead.service && lead.service !== "Anders") score += 10;
   if (lead.goal) score += 10;
   if (lead.websiteUrl) score += 10;
-  if (lead.phone) score += 10;
   if (lead.notes) score += 10;
   return { score, label: score >= 70 ? "Heet" : score >= 40 ? "Warm" : "Koud" };
 }

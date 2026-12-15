@@ -138,7 +138,6 @@ function AdminLeads() {
               <th className="px-4 py-3">Datum</th>
               <th className="px-4 py-3">Naam</th>
               <th className="px-4 py-3">E-mail</th>
-              <th className="px-4 py-3">Telefoon</th>
               <th className="px-4 py-3">Bericht</th>
               <th className="px-4 py-3">Actie</th>
             </tr>
@@ -161,15 +160,6 @@ function AdminLeads() {
                     <a className="underline" href={`mailto:${lead.email}`}>
                       {lead.email}
                     </a>
-                  </td>
-                  <td className="whitespace-nowrap px-4 py-3">
-                    {lead.phone ? (
-                      <a className="underline" href={`tel:${lead.phone.replace(/\s/g, "")}`}>
-                        {lead.phone}
-                      </a>
-                    ) : (
-                      "—"
-                    )}
                   </td>
                   <td className="px-4 py-3">
                     <button className="text-left" onClick={() => setOpen(isOpen ? null : lead.id)}>

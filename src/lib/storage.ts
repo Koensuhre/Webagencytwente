@@ -5,7 +5,6 @@ type Row = {
   created_at: string;
   name: string;
   email: string;
-  phone: string | null;
   company: string | null;
   service: string | null;
   goal: string | null;
@@ -31,7 +30,6 @@ function toLead(row: Row): Lead {
     createdAt: row.created_at,
     name: row.name,
     email: row.email,
-    phone: row.phone ?? undefined,
     company: row.company ?? undefined,
     service: row.service ?? "",
     goal: row.goal ?? "",
@@ -66,7 +64,6 @@ export async function saveLead(lead: Lead) {
     created_at: lead.createdAt,
     name: lead.name,
     email: lead.email,
-    phone: lead.phone ?? null,
     company: lead.company ?? null,
     service: lead.service,
     goal: lead.goal,

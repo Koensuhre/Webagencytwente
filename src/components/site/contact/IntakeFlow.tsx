@@ -324,15 +324,6 @@ export function IntakeFlow({ onBack }: { onBack: () => void }) {
                   autoComplete="email"
                   inputMode="email"
                 />
-                <TextField
-                  id="intake-telefoon"
-                  label="Telefoonnummer"
-                  optional
-                  value={answers.phone}
-                  onChange={(value) => set("phone", value)}
-                  autoComplete="tel"
-                  inputMode="tel"
-                />
               </StepShell>
             )}
 

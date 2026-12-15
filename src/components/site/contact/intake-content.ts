@@ -60,7 +60,6 @@ export type IntakeAnswers = {
   story: string;
   name: string;
   email: string;
-  phone: string;
 };
 
 export const emptyAnswers: IntakeAnswers = {
@@ -75,7 +74,6 @@ export const emptyAnswers: IntakeAnswers = {
   story: "",
   name: "",
   email: "",
-  phone: "",
 };
 
 export function labelOf(options: Option[], id: string) {
@@ -90,7 +88,6 @@ export function buildIntakeMessage(a: IntakeAnswers) {
     `Planning: ${labelOf(timingOptions, a.timing)}`,
     `Budget: ${labelOf(budgetOptions, a.budget)}`,
     a.website ? `Website: ${a.website}` : "",
-    a.phone ? `Telefoon: ${a.phone}` : "",
     "",
     "Toelichting:",
     a.story,

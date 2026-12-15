@@ -56,7 +56,7 @@ export const localPages: LocalPage[] = [
       },
       {
         title: "Na de livegang blijven we bereikbaar",
-        text: "Updates, back-ups en kleine aanpassingen kunnen we uit handen nemen. Je hoeft niet te bellen met een servicedesk in een ander land — je krijgt gewoon ons.",
+        text: "Updates, back-ups en kleine aanpassingen kunnen we uit handen nemen. Je hoeft geen servicedesk in een ander land te benaderen — je krijgt gewoon ons.",
       },
     ],
     contextTitle: "Waarom lokaal verschil maakt",
@@ -257,7 +257,7 @@ export const localPages: LocalPage[] = [
       },
       {
         title: "Snel op mobiel",
-        text: "De meeste bezoekers komen via hun telefoon, vaak onderweg. We bouwen licht, zodat je site binnen een paar tellen staat en niemand afhaakt.",
+        text: "De meeste bezoekers komen mobiel op je site, vaak onderweg. We bouwen licht, zodat je site binnen een paar tellen staat en niemand afhaakt.",
       },
       {
         title: "Gevonden worden in Hengelo",
@@ -327,7 +327,7 @@ export const localPages: LocalPage[] = [
       },
       {
         title: "Eigen ontwerp, geen template",
-        text: "Je krijgt een ontwerp dat bij jouw bedrijf hoort. Herkenbaar, rustig en gericht op de actie die je wilt: bellen, mailen of een offerte aanvragen.",
+        text: "Je krijgt een ontwerp dat bij jouw bedrijf hoort. Herkenbaar, rustig en gericht op de actie die je wilt: mailen of een offerte aanvragen.",
       },
       {
         title: "Techniek die scoort",
@@ -341,7 +341,7 @@ export const localPages: LocalPage[] = [
     contextTitle: "Waarom een bureau uit Twente",
     contextParagraphs: [
       "Van Enschede tot Almelo, van Oldenzaal tot Borne: de meeste ondernemers hier halen hun klanten uit de eigen regio. Dat vraagt een andere website dan een landelijke webshop — duidelijk over waar je zit, wat je doet en hoe snel je kunt schakelen.",
-      "Omdat we zelf in Twente zitten, kennen we die markt en zijn we bereikbaar zonder ticketsysteem. Je belt en je krijgt de mensen die je site hebben gebouwd.",
+      "Omdat we zelf in Twente zitten, kennen we die markt en zijn we bereikbaar zonder ticketsysteem. Je mailt de mensen die je site hebben gebouwd.",
     ],
     priceTitle: "Wat kost een website",
     priceIntro: "Drie richtprijzen. Na het kennismakingsgesprek weet je precies waar jij in valt.",

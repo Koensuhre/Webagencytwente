@@ -40,7 +40,6 @@ export async function createLeadFromBody(raw: unknown) {
       ...parsed.data,
       id: crypto.randomUUID(),
       createdAt: new Date().toISOString(),
-      phone: parsed.data.phone || undefined,
       company: parsed.data.company || undefined,
       websiteUrl: parsed.data.websiteUrl || undefined,
       notes: parsed.data.notes || undefined,
@@ -62,7 +61,6 @@ export async function createLeadFromBody(raw: unknown) {
           fields: [
             { label: "Naam", value: lead.name },
             { label: "E-mail", value: lead.email },
-            { label: "Telefoon", value: lead.phone || "—" },
             { label: "Bedrijf", value: lead.company || "—" },
             { label: "Dienst", value: lead.service || "—" },
             { label: "Doel", value: lead.goal || "—" },
